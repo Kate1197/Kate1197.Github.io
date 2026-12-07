@@ -6,9 +6,19 @@
     "米有物料啦",
     "剧宣",
     "转发",
-    "商务"
+    "商务",
+    "活动"
   ],
   "posts": [
+    {
+      "type": "original",
+      "text": "#尖叫之夜全员自定义官宣#\n是“丰盈生长”的2026，是有你们陪伴的2026[心]更多新故事，12月5日，我们#2026爱奇艺尖叫之夜# 见~ ​​​",
+      "category": "活动",
+      "date": "2026-12-3 10:13",
+      "link": "https://weibo.com/6671129497/RucBDlKuC",
+      "cover": "",
+      "coverUrl": "https://wx4.sinaimg.cn/mw690/007htnwRgy1ijmx8sv3hlj31qi334kjo.jpg"
+    },
     {
       "type": "repost",
       "date": "2026-11-29 17:28",
