@@ -8,9 +8,18 @@
     "转发",
     "商务",
     "活动",
-    "明星动态"
+    "明星动态",
+    "日常"
   ],
   "posts": [
+    {
+      "type": "original",
+      "date": "12-6 14:02",
+      "category": "日常",
+      "text": "时隔十二年的合照📷✌️✌️✌️[憧憬][憧憬][憧憬] ​​​",
+      "link": "https://weibo.com/6671129497/RuGnV203i",
+      "cover": "/uploads/007htnwrgy1ijr436iaavj34f82y5u11.jpg"
+    },
     {
       "type": "original",
       "date": "2026-12-6 07:11",
