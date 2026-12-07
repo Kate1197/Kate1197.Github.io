@@ -7,9 +7,26 @@
     "剧宣",
     "转发",
     "商务",
-    "活动"
+    "活动",
+    "明星动态"
   ],
   "posts": [
+    {
+      "type": "original",
+      "date": "2026-12-6 07:11",
+      "category": "米有物料啦",
+      "text": "澳。\n#米有物料啦##2026爱奇艺尖叫之夜# \n开心🥳🥳🥳！感谢爱奇艺～ ​​​",
+      "link": "https://weibo.com/6671129497/RuDH5ojnQ",
+      "cover": "/uploads/007htnwrgy1ijqs9dnfhvj31w02iokjl.jpg"
+    },
+    {
+      "type": "original",
+      "date": "2026-12-6 00:00",
+      "category": "明星动态",
+      "text": "内容来自明星动态",
+      "link": "https://weibo.com/6671129497/RuASi0VcB",
+      "cover": "/uploads/huojiang.webp"
+    },
     {
       "type": "original",
       "date": "2026-12-5 16:32",
