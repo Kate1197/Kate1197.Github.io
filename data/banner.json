@@ -17,6 +17,13 @@
   "extraBanners": [
     {
       "enabled": true,
+      "image": "/uploads/51miz-e1288241-f5c35f84.webp",
+      "title": "叮叮咚~ 新年圣诞树现已开启！",
+      "subtitle": "留下你的新年圣诞心愿，让美好心愿围绕你！",
+      "buttonUrl": "https://leavemeanote.app/t/89y77gry"
+    },
+    {
+      "enabled": true,
       "image": "/uploads/13343.webp",
       "subtitle": "每月15日，赴一场和艾米的线上之约，一起来聊聊日常，分享美好瞬间✨ ​​​",
       "title": "真艾降临 • 聊天室加载完毕！",
