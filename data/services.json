@@ -4,7 +4,8 @@
   "categories": [
     "聊天",
     "工具",
-    "游戏"
+    "游戏",
+    "限时活动"
   ],
   "notice": {
     "enabled": true,
@@ -13,6 +14,17 @@
     "skippable": true
   },
   "services": [
+    {
+      "enabled": true,
+      "promptMode": "inherit",
+      "name": "新年圣诞树留言",
+      "openMode": "embed",
+      "url": "https://leavemeanote.app/",
+      "desc": "让朋友们用秘密留言装满你的圣诞树。\n分享链接收集秘密留言，圣诞节早上一起打开。",
+      "promptSeconds": -1,
+      "id": "leavemeanote",
+      "category": "限时活动"
+    },
     {
       "enabled": false,
       "promptMode": "inherit",
