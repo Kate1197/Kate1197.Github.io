@@ -3,16 +3,16 @@
   "cards": [
     {
       "label": "微博粉丝",
-      "value": "290.1",
+      "value": "290.7",
       "unit": "万",
-      "meta": "@演员艾米 · 11/09 更新",
+      "meta": "@演员艾米 · 12/17 更新",
       "color": "#E6162D",
       "icon": "heart",
       "health": false
     },
     {
       "label": "抖音粉丝",
-      "value": "450.4",
+      "value": "457.2",
       "unit": "万",
       "meta": "@艾米 · 抖音官方账号",
       "color": "#FE2C55",
